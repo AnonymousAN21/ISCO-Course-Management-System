@@ -1,0 +1,2 @@
+# ISCO hanya memakai pustaka standar Python 3.12 (tkinter, json, pathlib, dst).
+# Tidak ada paket pihak ketiga yang perlu dipasang lewat pip.

@@ -1,0 +1,445 @@
+{
+  "students": [
+    {
+      "nim": "230211060008",
+      "name": "Angelica Pontoh",
+      "major": "Teknik Informatika",
+      "gpa": 3.5
+    },
+    {
+      "nim": "240211060012",
+      "name": "Michael Karundeng",
+      "major": "Teknik Informatika",
+      "gpa": 3.67
+    },
+    {
+      "nim": "240211060034",
+      "name": "Stefani Wowiling",
+      "major": "Teknik Informatika",
+      "gpa": 2.75
+    },
+    {
+      "nim": "240211060077",
+      "name": "Daniel Rumajar",
+      "major": "Teknik Elektro",
+      "gpa": 0.0
+    },
+    {
+      "nim": "250211060013",
+      "name": "Gabriel Abraham Kasenda",
+      "major": "Teknik Informatika",
+      "gpa": 4.0
+    },
+    {
+      "nim": "250211060021",
+      "name": "Natalia Tumewu",
+      "major": "Teknik Informatika",
+      "gpa": 3.45
+    },
+    {
+      "nim": "250211060045",
+      "name": "Jonathan Mokoginta",
+      "major": "Teknik Informatika",
+      "gpa": 3.0
+    },
+    {
+      "nim": "250211060052",
+      "name": "Priscilla Lengkong",
+      "major": "Teknik Elektro",
+      "gpa": 3.06
+    },
+    {
+      "nim": "250211060069",
+      "name": "Reeve Andrew Gracio Tangel",
+      "major": "Teknik Informatika",
+      "gpa": 4.0
+    },
+    {
+      "nim": "250211066968",
+      "name": "adwaww",
+      "major": "Teknik Informatika",
+      "gpa": 4.0
+    }
+  ],
+  "lecturers": [
+    {
+      "nidn": "0008099003",
+      "name": "Stevanus Lumentut, S.T., M.Cs.",
+      "department": "Teknik Informatika"
+    },
+    {
+      "nidn": "0012038501",
+      "name": "Dr. Meity Kaunang, S.Kom., M.T.",
+      "department": "Teknik Informatika"
+    },
+    {
+      "nidn": "0019128204",
+      "name": "Dr. Grace Rondonuwu, S.Kom., M.Kom.",
+      "department": "Teknik Informatika"
+    },
+    {
+      "nidn": "0023057602",
+      "name": "Ir. Frangky Sumampouw, M.Sc.",
+      "department": "Teknik Informatika"
+    },
+    {
+      "nidn": "1234456789",
+      "name": "asdwa",
+      "department": "Teknik Informatika"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CSP1100",
+      "name": "Pemrogramaan",
+      "credits": 5,
+      "lecturer_id": "0012038501",
+      "quota": 35,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Pengenalan",
+          "description": "test"
+        }
+      ]
+    },
+    {
+      "code": "CSP2121",
+      "name": "Aljabar Linear",
+      "credits": 2,
+      "lecturer_id": "0023057602",
+      "quota": 40,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Matriks",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "Determinan",
+          "description": ""
+        },
+        {
+          "number": 3,
+          "title": "Ruang vektor",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "CSP2141",
+      "name": "Struktur Data",
+      "credits": 3,
+      "lecturer_id": "0023057602",
+      "quota": 40,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Array dan linked list",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "Stack dan queue",
+          "description": ""
+        },
+        {
+          "number": 3,
+          "title": "Tree",
+          "description": ""
+        },
+        {
+          "number": 4,
+          "title": "Graph",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "CSP2161",
+      "name": "Basis Data",
+      "credits": 3,
+      "lecturer_id": "0008099003",
+      "quota": 35,
+      "modules": [
+        {
+          "number": 1,
+          "title": "ERD dan normalisasi",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "SQL dasar",
+          "description": ""
+        },
+        {
+          "number": 3,
+          "title": "Join dan subquery",
+          "description": ""
+        },
+        {
+          "number": 4,
+          "title": "Transaksi",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "CSP2171",
+      "name": "Pemrograman Berorientasi Objek",
+      "credits": 3,
+      "lecturer_id": "0012038501",
+      "quota": 40,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Pengantar PBO dan Python 3.12",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "Kelas, objek, dan konstruktor",
+          "description": ""
+        },
+        {
+          "number": 3,
+          "title": "Enkapsulasi dan property",
+          "description": ""
+        },
+        {
+          "number": 4,
+          "title": "Pewarisan dan abstraksi",
+          "description": ""
+        },
+        {
+          "number": 5,
+          "title": "Composition vs aggregation",
+          "description": ""
+        },
+        {
+          "number": 6,
+          "title": "Penanganan eksepsi",
+          "description": ""
+        },
+        {
+          "number": 7,
+          "title": "Persistensi JSON dan capstone",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "CSP2181",
+      "name": "Jaringan Komputer",
+      "credits": 3,
+      "lecturer_id": "0019128204",
+      "quota": 35,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Model OSI dan TCP/IP",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "Pengalamatan IP",
+          "description": ""
+        },
+        {
+          "number": 3,
+          "title": "Routing",
+          "description": ""
+        },
+        {
+          "number": 4,
+          "title": "Keamanan jaringan",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "CSP2191",
+      "name": "Interaksi Manusia dan Komputer",
+      "credits": 2,
+      "lecturer_id": "0012038501",
+      "quota": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Prinsip desain antarmuka",
+          "description": ""
+        },
+        {
+          "number": 2,
+          "title": "Evaluasi usability",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "enrollments": [
+    {
+      "nim": "230211060008",
+      "course_code": "CSP2141",
+      "lecturer_id": "0023057602",
+      "score": 4.0
+    },
+    {
+      "nim": "230211060008",
+      "course_code": "CSP2161",
+      "lecturer_id": "0008099003",
+      "score": 3.5
+    },
+    {
+      "nim": "230211060008",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 3.5
+    },
+    {
+      "nim": "230211060008",
+      "course_code": "CSP2181",
+      "lecturer_id": "0019128204",
+      "score": 3.0
+    },
+    {
+      "nim": "240211060012",
+      "course_code": "CSP2161",
+      "lecturer_id": "0008099003",
+      "score": 3.5
+    },
+    {
+      "nim": "240211060012",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 3.5
+    },
+    {
+      "nim": "240211060012",
+      "course_code": "CSP2181",
+      "lecturer_id": "0019128204",
+      "score": 4.0
+    },
+    {
+      "nim": "240211060034",
+      "course_code": "CSP2121",
+      "lecturer_id": "0023057602",
+      "score": 3.5
+    },
+    {
+      "nim": "240211060034",
+      "course_code": "CSP2141",
+      "lecturer_id": "0023057602",
+      "score": 2.0
+    },
+    {
+      "nim": "240211060034",
+      "course_code": "CSP2161",
+      "lecturer_id": "0008099003",
+      "score": 3.0
+    },
+    {
+      "nim": "240211060077",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": null
+    },
+    {
+      "nim": "240211060077",
+      "course_code": "CSP2181",
+      "lecturer_id": "0019128204",
+      "score": null
+    },
+    {
+      "nim": "250211060013",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 4.0
+    },
+    {
+      "nim": "250211060021",
+      "course_code": "CSP2141",
+      "lecturer_id": "0023057602",
+      "score": 3.0
+    },
+    {
+      "nim": "250211060021",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 3.5
+    },
+    {
+      "nim": "250211060021",
+      "course_code": "CSP2181",
+      "lecturer_id": "0019128204",
+      "score": 3.5
+    },
+    {
+      "nim": "250211060021",
+      "course_code": "CSP2191",
+      "lecturer_id": "0012038501",
+      "score": 4.0
+    },
+    {
+      "nim": "250211060045",
+      "course_code": "CSP2121",
+      "lecturer_id": "0023057602",
+      "score": 2.5
+    },
+    {
+      "nim": "250211060045",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 3.0
+    },
+    {
+      "nim": "250211060045",
+      "course_code": "CSP2191",
+      "lecturer_id": "0012038501",
+      "score": 3.5
+    },
+    {
+      "nim": "250211060052",
+      "course_code": "CSP2141",
+      "lecturer_id": "0023057602",
+      "score": 3.0
+    },
+    {
+      "nim": "250211060052",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 2.5
+    },
+    {
+      "nim": "250211060052",
+      "course_code": "CSP2191",
+      "lecturer_id": "0012038501",
+      "score": 4.0
+    },
+    {
+      "nim": "250211060069",
+      "course_code": "CSP2141",
+      "lecturer_id": "0023057602",
+      "score": 4.0
+    },
+    {
+      "nim": "250211060069",
+      "course_code": "CSP2161",
+      "lecturer_id": "0008099003",
+      "score": 4.0
+    },
+    {
+      "nim": "250211060069",
+      "course_code": "CSP2171",
+      "lecturer_id": "0012038501",
+      "score": 4.0
+    },
+    {
+      "nim": "250211066968",
+      "course_code": "CSP1100",
+      "lecturer_id": "0012038501",
+      "score": 4.0
+    }
+  ]
+}
