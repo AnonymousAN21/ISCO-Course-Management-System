@@ -107,13 +107,6 @@ untuk menyegarkan tampilan. View tidak pernah menyentuh Model atau berkas secara
 5. Rusak-rusakan `data/app_data.json` lalu jalankan ulang: aplikasi tetap jalan dengan data kosong,
    berkas lama dicadangkan ke `app_data.bak`.
 
-## Catatan font
-
-Font dibundel di `assets/fonts` dan didaftarkan otomatis saat aplikasi menyala (Windows dan Linux, tanpa
-library tambahan). Di macOS atau kalau pendaftaran gagal, aplikasi memakai font sistem yang mirip
-(Chalkboard SE, Comic Sans MS, atau Trebuchet MS), jadi tetap jalan tanpa error.
-Lilita One dan Comic Neue berlisensi SIL Open Font License (lihat berkas `OFL_*.txt`).
-
 ## Reset data
 
 Hapus isi `data/app_data.json` (atau hapus berkasnya) untuk mulai dari data kosong.
